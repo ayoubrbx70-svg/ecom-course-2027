@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كورس التجارة الإلكترونية الشامل - خطة 2027 للسوق الجزائري</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #10b981;
+            --accent-hover: #059669;
+            --danger: #ef4444;
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .top-bar {
+            background-color: var(--danger);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            border-radius: 0 0 24px 24px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .badge {
+            background-color: rgba(16, 185, 129, 0.2);
+            color: #34d399;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid #34d399;
+        }
+        .hero h1 {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        .hero h1 span {
+            color: #34d399;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        .price-box {
+            background: rgba(255,255,255,0.08);
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+        .old-price {
+            text-decoration: line-through;
+            color: #94a3b8;
+            font-size: 1.2rem;
+            margin-left: 10px;
+        }
+        .new-price {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #fbbf24;
+        }
+        .btn-cta {
+            background-color: var(--accent);
+            color: white;
+            text-decoration: none;
+            padding: 15px 40px;
+            border-radius: 12px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            display: inline-block;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+            border: none;
+            cursor: pointer;
+        }
+        .btn-cta:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+        .btn-cta:disabled {
+            background-color: #94a3b8;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        .section {
+            padding: 40px 20px;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 1.7rem;
+            font-weight: 900;
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+            border: 1px solid #e2e8f0;
+        }
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .curriculum-item {
+            background: white;
+            margin-bottom: 12px;
+            padding: 18px 20px;
+            border-radius: 12px;
+            border-right: 4px solid var(--accent);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+        }
+        .curriculum-item strong {
+            display: block;
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+        .order-section {
+            background: white;
+            border-radius: 20px;
+            padding: 35px 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border: 2px solid var(--accent);
+            margin-top: 20px;
+        }
+        .payment-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+        .pay-card {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+            text-align: center;
+        }
+        .pay-card h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        .copy-info {
+            background: white;
+            padding: 10px 12px;
+            border-radius: 8px;
+            font-family: monospace;
+            font-size: 1.05rem;
+            font-weight: bold;
+            direction: ltr;
+            text-align: center;
+            margin: 10px 0;
+            border: 1px dashed #94a3b8;
+            user-select: all;
+        }
+        .copy-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .copy-btn:hover {
+            opacity: 0.9;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+        .form-group input[type="file"] {
+            background: #f8fafc;
+            border: 2px dashed var(--accent);
+            cursor: pointer;
+        }
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+        .note-box {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            color: #92400e;
+            padding: 12px 15px;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        .success-message {
+            display: none;
+            background: #ecfdf5;
+            border: 2px solid #10b981;
+            color: #065f46;
+            padding: 30px 20px;
+            border-radius: 16px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .success-message h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        .error-message {
+            display: none;
+            background: #fef2f2;
+            border: 1px solid #ef4444;
+            color: #991b1b;
+            padding: 12px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.6rem; }
+            .new-price { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        🔥 عرض خاص لفترة محدودة: تخفيض كبير على النسخة الجديدة المحدثة لخطة 2027!
+    </div>
+
+    <header class="hero">
+        <div class="container">
+            <span class="badge">مخصص للسوق الجزائري 58 ولاية 🇩🇿</span>
+            <h1>الدليل الشامل لاحتراف <span>التجارة الإلكترونية</span> والانطلاق بقوة في 2027</h1>
+            <p>كورس تطبيقي من الصفر للاحتراف: كيف تجد المنتج الرابح، تطلق حملات إعلانية ناجحة بأقل ميزانية، تقلل الروتور، وتضاعف مبيعاتك في الجزائر.</p>
+            
+            <div class="price-box">
+                <span class="old-price">6000 دج</span>
+                <span class="new-price">1500 دج فقط</span>
+            </div>
+            <br>
+            <a href="#order" class="btn-cta">اطلب الكورس الآن وابدأ فوراً</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="section">
+            <h2 class="section-title">لماذا هذا الكورس بالضبط لعام 2027؟</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>🎯 استراتيجيات 2027 المحدثة</h3>
+                    <p>الطرق القديمة لم تعد تعمل كما كانت. ستحصل على أحدث أسرار الخوارزميات وإعلانات فيسبوك وتيك توك المناسبة للعام الجديد.</p>
+                </div>
+                <div class="card">
+                    <h3>🇩🇿 مبني على واقع السوق الجزائري</h3>
+                    <p>لا نظريات أجنبية لا تصلح هنا. نتحدث عن الدفع عند الاستلام (COD)، شركات التوصيل المحلية، وتأكيد الطلبيات مع الزبون الجزائري.</p>
+                </div>
+                <div class="card">
+                    <h3>💰 خطة واضحة بأقل رأس مال</h3>
+                    <p>تعلم كيف تبدأ بميزانية صغيرة وتختبر المنتجات بذكاء دون حرق أموالك في إعلانات خاسرة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">ماذا ستتعلم داخل الكورس؟</h2>
+            <div class="curriculum-item">
+                <strong>الوحدة 1: عقلية السوق الجزائري واختيار المنتج الرابح</strong>
+                كيف تكتشف المنتجات التي يبحث عنها الزبون الجزائري فعلاً، ومصادر الجملة الموثوقة (أو الاستيراد).
+            </div>
+            <div class="curriculum-item">
+                <strong>الوحدة 2: إنشاء متجر وصفحة هبوط تحقق مبيعات</strong>
+                تصميم صفحة هبوط سريعة تقنع الزائر بالشراء فوراً، مع ضبط نماذج الطلب للولايات والبلديات.
+            </div>
+            <div class="curriculum-item">
+                <strong>الوحدة 3: إعلانات فيسبوك وإنستغرام وتيك توك (خطة 2027)</strong>
+                من الصفر: إطلاق أول حملة، قراءة الأرقام (KPIs)، استراتيجية التستينغ (Testing) والتكبير (Scaling).
+            </div>
+            <div class="curriculum-item">
+                <strong>الوحدة 4: صناعة الكرييتيف (الفيديوهات والصور الإعلانية)</strong>
+                كيف تصنع إعلاناً يوقف الزبون عن التصفح ويدفعه للطلب، حتى باستخدام هاتفك فقط.
+            </div>
+            <div class="curriculum-item">
+                <strong>الوحدة 5: تأكيد الطلبيات وتقليل نسبة الروتور (Retour)</strong>
+                أفضل سكريبتات التأكيد بالدارجة الجزائرية، وكيفية التعامل مع شركات التوصيل لحماية أرباحك.
+            </div>
+        </section>
+
+        <section class="section" id="order">
+            <div class="order-section">
+                <h2 class="section-title" style="margin-bottom: 10px;">خطوات الطلب والحصول على الكورس</h2>
+                <p style="text-align: center; color: var(--text-muted);">السعر بعد التخفيض: <strong style="color: var(--danger); font-size: 1.2rem;">1500 دج فقط</strong> (دفع مرة واحدة، وصول مدى الحياة)</p>
+
+                <div class="payment-methods">
+                    <div class="pay-card">
+                        <h4>💳 الدفع عبر بريدي موب (BaridiMob)</h4>
+                        <p>أرسل مبلغ <strong>1500 دج</strong> إلى الـ RIP التالي:</p>
+                        <div class="copy-info" id="ripNumber">00799999004417908371</div>
+                        <button type="button" class="copy-btn" onclick="copyText('ripNumber', this)">نسخ رقم الـ RIP</button>
+                    </div>
+                    <div class="pay-card">
+                        <h4>🏦 الدفع عبر CCP</h4>
+                        <p>أرسل مبلغ <strong>1500 دج</strong> عبر البريد إلى الحساب:</p>
+                        <div class="copy-info" id="ccpNumber">004417908371</div>
+                        <button type="button" class="copy-btn" onclick="copyText('ccpNumber', this)">نسخ رقم CCP</button>
+                    </div>
+                </div>
+
+                <div class="note-box">
+                    <strong>📌 ملاحظة هامة:</strong> بعد إرسال مبلغ 1500 دج، قم بملء الاستمارة بالأسفل وإرفاق <strong>صورة وصل الدفع</strong> ثم اضغط على تأكيد الطلب، وسيصلك الكورس إلى بريدك الإلكتروني بعد مراجعة الوصل مباشرة.
+                </div>
+
+                <div id="errorBox" class="error-message"></div>
+
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label>الاسم الكامل:</label>
+                        <input type="text" id="fullname" required placeholder="مثال: محمد أمين">
+                    </div>
+                    <div class="form-group">
+                        <label>رقم الهاتف:</label>
+                        <input type="tel" id="phone" required placeholder="05 / 06 / 07 ...">
+                    </div>
+                    <div class="form-group">
+                        <label>البريد الإلكتروني (لإرسال رابط الكورس):</label>
+                        <input type="email" id="email" required placeholder="example@gmail.com">
+                    </div>
+                    <div class="form-group">
+                        <label>طريقة الدفع التي استعملتها:</label>
+                        <select id="paymentMethod" required>
+                            <option value="بريدي موب (BaridiMob)">بريدي موب (BaridiMob)</option>
+                            <option value="حساب بريدي جاري (CCP)">حساب بريدي جاري (CCP)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>📸 أرفق صورة وصل الدفع (إجباري):</label>
+                        <input type="file" id="receiptFile" accept="image/*" required>
+                    </div>
+                    <button type="submit" id="submitBtn" class="btn-cta" style="width: 100%;">
+                        تأكيد الطلب وإرسال الوصل الآن ✅
+                    </button>
+                </form>
+
+                <div id="successBox" class="success-message">
+                    <h3>✅ تم تأكيد طلبك بنجاح!</h3>
+                    <p>لقد استلمنا معلوماتك وصورة وصل الدفع بنجاح. سيتم مراجعة الطلب وإرسال رابط الكورس إلى بريدك الإلكتروني (<strong id="confirmedEmail"></strong>) في أقرب وقت ممكن.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        جميع الحقوق محفوظة © 2026 - 2027 | كورس التجارة الإلكترونية الشامل
+    </footer>
+
+    <script>
+        const TELEGRAM_BOT_TOKEN = '9125438083:AAEmFfsZfq53z4lxOroYF4m8ATcuuH7wCtc';
+        const TELEGRAM_CHAT_ID = '6578805495';
+
+        function copyText(elementId, btn) {
+            const text = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                const originalText = btn.innerText;
+                btn.innerText = 'تم النسخ ✅';
+                setTimeout(() => { btn.innerText = originalText; }, 2000);
+            });
+        }
+
+        document.getElementById('orderForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const submitBtn = document.getElementById('submitBtn');
+            const errorBox = document.getElementById('errorBox');
+            const successBox = document.getElementById('successBox');
+            const orderForm = document.getElementById('orderForm');
+
+            const name = document.getElementById('fullname').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const payment = document.getElementById('paymentMethod').value;
+            const file = document.getElementById('receiptFile').files[0];
+
+            if (!file) {
+                errorBox.innerText = 'يرجى إرفاق صورة وصل الدفع أولاً.';
+                errorBox.style.display = 'block';
+                return;
+            }
+
+            errorBox.style.display = 'none';
+            submitBtn.disabled = true;
+            submitBtn.innerText = 'جاري إرسال الطلب والوصل... ⏳';
+
+            const caption = `🔔 طلب جديد لكورس التجارة الإلكترونية 2027\n\n` +
+                            `👤 الاسم: ${name}\n` +
+                            `📱 الهاتف: ${phone}\n` +
+                            `📧 الإيميل: ${email}\n` +
+                            `💳 طريقة الدفع: ${payment}`;
+
+            const formData = new FormData();
+            formData.append('chat_id', TELEGRAM_CHAT_ID);
+            formData.append('photo', file);
+            formData.append('caption', caption);
+
+            try {
+                const response = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendPhoto`, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const result = await response.json();
+
+                if (result.ok) {
+                    orderForm.style.display = 'none';
+                    document.getElementById('confirmedEmail').innerText = email;
+                    successBox.style.display = 'block';
+                } else {
+                    throw new Error(result.description || 'فشل الإرسال');
+                }
+            } catch (err) {
+                errorBox.innerText = 'حدث خطأ أثناء إرسال الطلب، يرجى التحقق من اتصال الإنترنت والمحاولة مجدداً.';
+                errorBox.style.display = 'block';
+                submitBtn.disabled = false;
+                submitBtn.innerText = 'تأكيد الطلب وإرسال الوصل الآن ✅';
+            }
+        });
+    </script>
+
+</body>
+</html>
+
